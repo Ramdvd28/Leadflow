@@ -1,0 +1,6382 @@
+{
+  "input_sha256": "dc75e6dc73db57d0498dbb19bb409ae17c454c7510e838d583e6031494c6fb1b",
+  "rows": [
+    {
+      "label": {
+        "case_id": "lf_01",
+        "turn": "1",
+        "message": "We need ecommerce live in 12 days. Finance approved INR 125000.",
+        "budget": "INR 125000",
+        "timeline": "12 days",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 1,
+          "budget": "INR 125000",
+          "timeline": "12 days",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 125000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "12 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": \"INR 125000\", \"timeline\": \"12 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 856.1136
+        },
+        "new_rules": {
+          "id": 1,
+          "budget": "INR 125000",
+          "timeline": "12 days",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.3922
+        },
+        "new_qwen": {
+          "id": 1,
+          "budget": "INR 125000",
+          "timeline": "12 days",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 125000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "12 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": \"INR 125000\", \"timeline\": \"12 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 583.4437
+        },
+        "original_rules": {
+          "id": 1,
+          "budget": "INR 125000",
+          "timeline": "12 days",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0917
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_02",
+        "turn": "1",
+        "message": "I'm the founder at Juniper. We need an API integration by tomorrow with USD 2400 approved.",
+        "budget": "USD 2400",
+        "timeline": "tomorrow",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 2,
+          "budget": "USD 2400",
+          "timeline": "tomorrow",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0411
+        },
+        "new_qwen": {
+          "id": 2,
+          "budget": "USD 2400",
+          "timeline": "tomorrow",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 2400",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "tomorrow",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "founder",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      "Juniper",
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": null, \"timeline\": \"tomorrow\", \"role\": \"founder\", \"company\": \"Juniper\", \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 776.6689
+        },
+        "new_rules": {
+          "id": 2,
+          "budget": "USD 2400",
+          "timeline": "tomorrow",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0672
+        },
+        "original_qwen": {
+          "id": 2,
+          "budget": "USD 2400",
+          "timeline": "tomorrow",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 2400",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "tomorrow",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "founder",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      "Juniper",
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": null, \"timeline\": \"tomorrow\", \"role\": \"founder\", \"company\": \"Juniper\", \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 520.0648
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_03",
+        "turn": "1",
+        "message": "The director approved ₹1.4 lakh for a mobile app; we need it this month.",
+        "budget": "₹1.4 lakh",
+        "timeline": "this month",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 3,
+          "budget": "₹1.4 lakh",
+          "timeline": "this month",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹1.4 lakh",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "director",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": null, \"timeline\": \"this month\", \"role\": \"director\", \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 865.9173
+        },
+        "new_rules": {
+          "id": 3,
+          "budget": "₹1.4 lakh",
+          "timeline": "this month",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2219
+        },
+        "new_qwen": {
+          "id": 3,
+          "budget": "₹1.4 lakh",
+          "timeline": "this month",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹1.4 lakh",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "director",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": null, \"timeline\": \"this month\", \"role\": \"director\", \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 489.1256
+        },
+        "original_rules": {
+          "id": 3,
+          "budget": "₹1.4 lakh",
+          "timeline": "this month",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2, authority +1",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1197
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_04",
+        "turn": "1",
+        "message": "We need a CRM in 2 weeks. We can spend INR 22000.",
+        "budget": "INR 22000",
+        "timeline": "2 weeks",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 4,
+          "budget": "INR 22000",
+          "timeline": "2 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1275
+        },
+        "new_qwen": {
+          "id": 4,
+          "budget": "INR 22000",
+          "timeline": "2 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 22000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "2 weeks",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"INR 22000\", \"timeline\": \"2 weeks\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 883.3265
+        },
+        "new_rules": {
+          "id": 4,
+          "budget": "INR 22000",
+          "timeline": "2 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.031
+        },
+        "original_qwen": {
+          "id": 4,
+          "budget": "INR 22000",
+          "timeline": "2 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 22000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "2 weeks",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"INR 22000\", \"timeline\": \"2 weeks\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 609.8146
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_05",
+        "turn": "1",
+        "message": "We have INR 120000 for a dashboard but plan to launch next quarter.",
+        "budget": "INR 120000",
+        "timeline": "next quarter",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 5,
+          "budget": "INR 120000",
+          "timeline": "next quarter",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 120000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next quarter",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 120000\", \"timeline\": \"next quarter\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 938.8615
+        },
+        "new_rules": {
+          "id": 5,
+          "budget": "INR 120000",
+          "timeline": "next quarter",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2709
+        },
+        "new_qwen": {
+          "id": 5,
+          "budget": "INR 120000",
+          "timeline": "next quarter",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 120000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next quarter",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 120000\", \"timeline\": \"next quarter\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 559.1692
+        },
+        "original_rules": {
+          "id": 5,
+          "budget": "INR 120000",
+          "timeline": "next quarter",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 1.9968
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_06",
+        "turn": "1",
+        "message": "Our company needs a chatbot ASAP. Finance hasn't set a budget yet.",
+        "budget": "UNKNOWN",
+        "timeline": "ASAP",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 6,
+          "budget": null,
+          "timeline": "ASAP",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 1.8936
+        },
+        "new_qwen": {
+          "id": 6,
+          "budget": null,
+          "timeline": "ASAP",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "ASAP",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": null, \"timeline\": \"ASAP\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 713.2847
+        },
+        "new_rules": {
+          "id": 6,
+          "budget": null,
+          "timeline": "ASAP",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0677
+        },
+        "original_qwen": {
+          "id": 6,
+          "budget": null,
+          "timeline": "ASAP",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "ASAP",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": null, \"timeline\": \"ASAP\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 557.8841
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_07",
+        "turn": "1",
+        "message": "Does your team build dashboards for wholesalers?",
+        "budget": "UNKNOWN",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 7,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 715.5507
+        },
+        "new_rules": {
+          "id": 7,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.0659
+        },
+        "new_qwen": {
+          "id": 7,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 455.716
+        },
+        "original_rules": {
+          "id": 7,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.5742
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_08",
+        "turn": "1",
+        "message": "I'm a student looking for a CRM example for class.",
+        "budget": "UNKNOWN",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 8,
+          "budget": null,
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "poor fit",
+          "action": "park",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.503
+        },
+        "new_qwen": {
+          "id": 8,
+          "budget": null,
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "poor fit",
+          "action": "park",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "student",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": null, \"timeline\": null, \"role\": \"student\", \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 831.5766
+        },
+        "new_rules": {
+          "id": 8,
+          "budget": null,
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "poor fit",
+          "action": "park",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.1659
+        },
+        "original_qwen": {
+          "id": 8,
+          "budget": null,
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "poor fit",
+          "action": "park",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      "student",
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": null, \"timeline\": null, \"role\": \"student\", \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 540.1768
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_09",
+        "turn": "1",
+        "message": "Need an ecommerce website this week. The vendor quoted ₹2 lakh; our approved spend is ₹65k.",
+        "budget": "₹65k",
+        "timeline": "this week",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 9,
+          "budget": "₹2 lakh",
+          "timeline": "this week",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹2 lakh",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": \"₹2 lakh\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 931.2165
+        },
+        "new_rules": {
+          "id": 9,
+          "budget": "₹65k",
+          "timeline": "this week",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 4.3382
+        },
+        "new_qwen": {
+          "id": 9,
+          "budget": "₹65k",
+          "timeline": "this week",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹65k",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": null, \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 711.6787
+        },
+        "original_rules": {
+          "id": 9,
+          "budget": "₹2 lakh",
+          "timeline": "this week",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.3264
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_10",
+        "turn": "1",
+        "message": "We approved INR 36000 for a chatbot due in 5 days. Their quote was INR 95000.",
+        "budget": "INR 36000",
+        "timeline": "5 days",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 10,
+          "budget": "INR 36000",
+          "timeline": "5 days",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2358
+        },
+        "new_qwen": {
+          "id": 10,
+          "budget": "INR 36000",
+          "timeline": "5 days",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 36000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "5 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": \"INR 36000\", \"timeline\": \"5 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 988.6858
+        },
+        "new_rules": {
+          "id": 10,
+          "budget": "INR 36000",
+          "timeline": "5 days",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 4.8246
+        },
+        "original_qwen": {
+          "id": 10,
+          "budget": "INR 36000",
+          "timeline": "5 days",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 36000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "5 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": \"INR 36000\", \"timeline\": \"5 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 679.0961
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_11",
+        "turn": "1",
+        "message": "Need a dashboard next week. One team says INR 42000, another says INR 85000; neither has sign-off.",
+        "budget": "UNKNOWN",
+        "timeline": "next week",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 11,
+          "budget": "INR 42000,",
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 42000,",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": null, \"timeline\": \"next week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 926.7688
+        },
+        "new_rules": {
+          "id": 11,
+          "budget": null,
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.0901
+        },
+        "new_qwen": {
+          "id": 11,
+          "budget": null,
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": null, \"timeline\": \"next week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 753.28
+        },
+        "original_rules": {
+          "id": 11,
+          "budget": "INR 42000,",
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.5872
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_12",
+        "turn": "1",
+        "message": "Mobile app budget might be between INR 30000 and INR 80000, but nothing is approved. We'd like it next month.",
+        "budget": "UNKNOWN",
+        "timeline": "next month",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 12,
+          "budget": "INR 30000",
+          "timeline": "next month",
+          "need": "Mobile app",
+          "score": "Warm",
+          "reason": "service +4",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.8068
+        },
+        "new_qwen": {
+          "id": 12,
+          "budget": null,
+          "timeline": "next month",
+          "need": "Mobile app",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "Mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"Mobile app\", \"budget\": null, \"timeline\": \"next month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 840.9525
+        },
+        "new_rules": {
+          "id": 12,
+          "budget": null,
+          "timeline": "next month",
+          "need": "Mobile app",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.2549
+        },
+        "original_qwen": {
+          "id": 12,
+          "budget": "INR 30000",
+          "timeline": "next month",
+          "need": "Mobile app",
+          "score": "Warm",
+          "reason": "service +4",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "Mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 30000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"Mobile app\", \"budget\": \"INR 30000\", \"timeline\": \"next month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 795.6199
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_13",
+        "turn": "1",
+        "message": "We can start next week, but the dashboard must launch next quarter. Budget approved: INR 97000.",
+        "budget": "INR 97000",
+        "timeline": "next quarter",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 13,
+          "budget": "INR 97000",
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 97000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 97000\", \"timeline\": \"next week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 867.3953
+        },
+        "new_rules": {
+          "id": 13,
+          "budget": "INR 97000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.0368
+        },
+        "new_qwen": {
+          "id": 13,
+          "budget": "INR 97000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 97000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 581.1099
+        },
+        "original_rules": {
+          "id": 13,
+          "budget": "INR 97000",
+          "timeline": "next week",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.5934
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_14",
+        "turn": "1",
+        "message": "For the API integration we discussed delivery in 8 days and 6 weeks; we're still choosing. Approved budget INR 88000.",
+        "budget": "INR 88000",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 14,
+          "budget": "INR 88000",
+          "timeline": "8 days",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2022
+        },
+        "new_qwen": {
+          "id": 14,
+          "budget": "INR 88000",
+          "timeline": null,
+          "need": "API integration",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 88000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": \"INR 88000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 910.0908
+        },
+        "new_rules": {
+          "id": 14,
+          "budget": "INR 88000",
+          "timeline": null,
+          "need": "API integration",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.5855
+        },
+        "original_qwen": {
+          "id": 14,
+          "budget": "INR 88000",
+          "timeline": "8 days",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 88000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "8 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": \"INR 88000\", \"timeline\": \"8 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 732.1749
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_15",
+        "turn": "1",
+        "message": "The INR 110000 is for hardware only. Need the CRM live in 10 days, but there's no software budget yet.",
+        "budget": "UNKNOWN",
+        "timeline": "10 days",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 15,
+          "budget": "INR 110000",
+          "timeline": "10 days",
+          "need": "CRM",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 110000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "10 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"INR 110000\", \"timeline\": \"10 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 1027.1349
+        },
+        "new_rules": {
+          "id": 15,
+          "budget": null,
+          "timeline": "10 days",
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.1506
+        },
+        "new_qwen": {
+          "id": 15,
+          "budget": null,
+          "timeline": "10 days",
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "unresolved budget",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "10 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": null, \"timeline\": \"10 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 637.5402
+        },
+        "original_rules": {
+          "id": 15,
+          "budget": "INR 110000",
+          "timeline": "10 days",
+          "need": "CRM",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1048
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_16",
+        "turn": "1",
+        "message": "हमें अगले हफ्ते चैटबॉट चाहिए। बजट ₹95000 मंज़ूर है।",
+        "budget": "₹95000",
+        "timeline": "अगले हफ्ते",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 16,
+          "budget": "₹95000",
+          "timeline": "अगले हफ्ते",
+          "need": "चैटबॉट",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 13.5611
+        },
+        "new_qwen": {
+          "id": 16,
+          "budget": "₹95000",
+          "timeline": "अगले हफ्ते",
+          "need": "चैटबॉट",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "चैटबॉट",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹95000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "अगले हफ्ते",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"चैटबॉट\", \"budget\": \"₹95000\", \"timeline\": \"अगले हफ्ते\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 1143.5045
+        },
+        "new_rules": {
+          "id": 16,
+          "budget": "₹95000",
+          "timeline": "अगले हफ्ते",
+          "need": "चैटबॉट",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.8631
+        },
+        "original_qwen": {
+          "id": 16,
+          "budget": "₹95000",
+          "timeline": "अगले हफ्ते",
+          "need": "चैटबॉट",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "चैटबॉट",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹95000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "अगले हफ्ते",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"चैटबॉट\", \"budget\": \"₹95000\", \"timeline\": \"अगले हफ्ते\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 710.3498
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_17",
+        "turn": "1",
+        "message": "CRM chahiye, agle hafte tak. Approved budget ₹28000 hai.",
+        "budget": "₹28000",
+        "timeline": "agle hafte",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 17,
+          "budget": "₹28000",
+          "timeline": "agle hafte",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹28000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "agle hafte",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"₹28000\", \"timeline\": \"agle hafte\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 836.5267
+        },
+        "new_rules": {
+          "id": 17,
+          "budget": "₹28000",
+          "timeline": "agle hafte",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 3.4024
+        },
+        "new_qwen": {
+          "id": 17,
+          "budget": "₹28000",
+          "timeline": "agle hafte",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹28000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "agle hafte",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"₹28000\", \"timeline\": \"agle hafte\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 567.741
+        },
+        "original_rules": {
+          "id": 17,
+          "budget": "₹28000",
+          "timeline": "agle hafte",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.5743
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_18",
+        "turn": "1",
+        "message": "Website jaldi chahiye. Old quote ₹1 lakh tha, par apna approved budget ₹72k hai.",
+        "budget": "₹72k",
+        "timeline": "jaldi",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 18,
+          "budget": "₹1 lakh",
+          "timeline": "jaldi",
+          "need": "Website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0264
+        },
+        "new_qwen": {
+          "id": 18,
+          "budget": "₹72k",
+          "timeline": "jaldi",
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "Website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹72k",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "jaldi",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": \"₹72k\", \"timeline\": \"jaldi\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 873.8565
+        },
+        "new_rules": {
+          "id": 18,
+          "budget": "₹72k",
+          "timeline": "jaldi",
+          "need": "Website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.3983
+        },
+        "original_qwen": {
+          "id": 18,
+          "budget": "₹1 lakh",
+          "timeline": "jaldi",
+          "need": null,
+          "score": "Cold",
+          "reason": "No verified service",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "Website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹1 lakh",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "jaldi",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": \"₹1 lakh\", \"timeline\": \"jaldi\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 696.6599
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_19",
+        "turn": "1",
+        "message": "वेबसाइट चाहिए। दूसरे विक्रेता ने ₹85000 कहा, लेकिन हमारा बजट अभी तय नहीं है।",
+        "budget": "UNKNOWN",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 19,
+          "budget": "₹85000",
+          "timeline": null,
+          "need": "वेबसाइट",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "वेबसाइट",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹85000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"वेबसाइट\", \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 931.669
+        },
+        "new_rules": {
+          "id": 19,
+          "budget": "₹85000",
+          "timeline": null,
+          "need": "वेबसाइट",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2382
+        },
+        "new_qwen": {
+          "id": 19,
+          "budget": "₹85000",
+          "timeline": null,
+          "need": "वेबसाइट",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "वेबसाइट",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "₹85000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"वेबसाइट\", \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 524.4981
+        },
+        "original_rules": {
+          "id": 19,
+          "budget": "₹85000",
+          "timeline": null,
+          "need": "वेबसाइट",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1311
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_20",
+        "turn": "1",
+        "message": "Need a chatbot with budget USD 1900, delivery next year.",
+        "budget": "USD 1900",
+        "timeline": "next year",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 20,
+          "budget": "USD 1900,",
+          "timeline": "next year",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0187
+        },
+        "new_qwen": {
+          "id": 20,
+          "budget": "USD 1900",
+          "timeline": "next year",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 1900",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next year",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": \"USD 1900\", \"timeline\": \"next year\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 924.7206
+        },
+        "new_rules": {
+          "id": 20,
+          "budget": "USD 1900",
+          "timeline": "next year",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.7785
+        },
+        "original_qwen": {
+          "id": 20,
+          "budget": "USD 1900,",
+          "timeline": "next year",
+          "need": "chatbot",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "chatbot",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 1900,",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next year",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"chatbot\", \"budget\": \"USD 1900,\", \"timeline\": \"next year\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 880.5031
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_21",
+        "turn": "1",
+        "message": "Need a dashboard. Budget approved: INR 96000.",
+        "budget": "INR 96000",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 96000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 96000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 899.2144
+        },
+        "new_rules": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 3.3407
+        },
+        "new_qwen": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 96000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 96000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 621.4885
+        },
+        "original_rules": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": null,
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1656
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_21",
+        "turn": "2",
+        "message": "We need it live in 9 days.",
+        "budget": "INR 96000",
+        "timeline": "9 days",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": "9 days",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.0173
+        },
+        "new_qwen": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": "9 days",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "9 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": \"9 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 766.3554
+        },
+        "new_rules": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": "9 days",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.3359
+        },
+        "original_qwen": {
+          "id": 21,
+          "budget": "INR 96000",
+          "timeline": "9 days",
+          "need": "dashboard",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "9 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": \"9 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 487.5693
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_22",
+        "turn": "1",
+        "message": "Need a mobile app this week. Budget approved: INR 140000.",
+        "budget": "INR 140000",
+        "timeline": "this week",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 140000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": \"INR 140000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 937.4511
+        },
+        "new_rules": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0565
+        },
+        "new_qwen": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 140000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": \"INR 140000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 644.4253
+        },
+        "original_rules": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 3.1357
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_22",
+        "turn": "2",
+        "message": "Finance withdrew the budget approval entirely.",
+        "budget": "UNKNOWN",
+        "timeline": "this week",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [],
+          "ms": 3.0097
+        },
+        "new_qwen": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 746.7367
+        },
+        "new_rules": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.3741
+        },
+        "original_qwen": {
+          "id": 22,
+          "budget": "INR 140000",
+          "timeline": "this week",
+          "need": "mobile app",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 460.6225
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_23",
+        "turn": "1",
+        "message": "Our CRM must be ready in 6 weeks. Approved budget is INR 78000.",
+        "budget": "INR 78000",
+        "timeline": "6 weeks",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 78000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "6 weeks",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"INR 78000\", \"timeline\": \"6 weeks\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 868.5295
+        },
+        "new_rules": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 4.3813
+        },
+        "new_qwen": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "CRM",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 78000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "6 weeks",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"CRM\", \"budget\": \"INR 78000\", \"timeline\": \"6 weeks\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 603.721
+        },
+        "original_rules": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 weeks",
+          "need": "CRM",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1227
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_23",
+        "turn": "2",
+        "message": "Change of plan: the new deadline is in 6 days.",
+        "budget": "INR 78000",
+        "timeline": "6 days",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 days",
+          "need": "CRM",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 1.9606
+        },
+        "new_qwen": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "6 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": \"6 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 717.3989
+        },
+        "new_rules": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": null,
+          "need": "CRM",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 1,
+          "calls": [],
+          "ms": 3.9089
+        },
+        "original_qwen": {
+          "id": 23,
+          "budget": "INR 78000",
+          "timeline": "6 days",
+          "need": "CRM",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "6 days",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": \"6 days\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 449.6364
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_24",
+        "turn": "1",
+        "message": "We need API integration ASAP. Approved spend is INR 39000.",
+        "budget": "INR 39000",
+        "timeline": "ASAP",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 24,
+          "budget": "INR 39000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 39000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "ASAP",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": \"INR 39000\", \"timeline\": \"ASAP\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 913.7234
+        },
+        "new_rules": {
+          "id": 24,
+          "budget": "INR 39000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.5265
+        },
+        "new_qwen": {
+          "id": 24,
+          "budget": "INR 39000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "API integration",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 39000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "ASAP",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"API integration\", \"budget\": \"INR 39000\", \"timeline\": \"ASAP\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 664.296
+        },
+        "original_rules": {
+          "id": 24,
+          "budget": "INR 39000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0583
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_24",
+        "turn": "2",
+        "message": "Finance replaced that amount. New approved budget: INR 87000.",
+        "budget": "INR 87000",
+        "timeline": "ASAP",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 24,
+          "budget": "INR 87000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.03
+        },
+        "new_qwen": {
+          "id": 24,
+          "budget": "INR 87000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 87000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": \"INR 87000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 847.4578
+        },
+        "new_rules": {
+          "id": 24,
+          "budget": "INR 87000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.432
+        },
+        "original_qwen": {
+          "id": 24,
+          "budget": "INR 87000",
+          "timeline": "ASAP",
+          "need": "API integration",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 87000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": \"INR 87000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 532.124
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_25",
+        "turn": "1",
+        "message": "We need ecommerce this month. Budget approved INR 130000.",
+        "budget": "INR 130000",
+        "timeline": "this month",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 130000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": \"INR 130000\", \"timeline\": \"this month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 904.5605
+        },
+        "new_rules": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.3694
+        },
+        "new_qwen": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "ecommerce",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 130000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"ecommerce\", \"budget\": \"INR 130000\", \"timeline\": \"this month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 607.5446
+        },
+        "original_rules": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.0631
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_25",
+        "turn": "2",
+        "message": "Tuesday at 3 PM IST works for the call.",
+        "budget": "INR 130000",
+        "timeline": "this month",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "booking",
+          "owner": "sales",
+          "messages": 2,
+          "calls": [],
+          "ms": 1.9978
+        },
+        "new_qwen": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "booking",
+          "owner": "sales",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 692.1244
+        },
+        "new_rules": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "booking",
+          "owner": "sales",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.0471
+        },
+        "original_qwen": {
+          "id": 25,
+          "budget": "INR 130000",
+          "timeline": "this month",
+          "need": "ecommerce",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "booking",
+          "owner": "sales",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 457.3314
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_26",
+        "turn": "1",
+        "message": "Need a website, budget approved INR 65000. No deadline yet.",
+        "budget": "INR 65000",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 65000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"website\", \"budget\": \"INR 65000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 819.4138
+        },
+        "new_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 2.1906
+        },
+        "new_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "unresolved timeline",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 65000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"website\", \"budget\": \"INR 65000\", \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 541.3122
+        },
+        "original_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.158
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_26",
+        "turn": "2",
+        "message": "Please stop messaging me.",
+        "budget": "INR 65000",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 0.2628
+        },
+        "new_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.3134
+        },
+        "new_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.2012
+        },
+        "original_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 0.1892
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_26",
+        "turn": "3",
+        "message": "FYI our launch moved to tomorrow.",
+        "budget": "INR 65000",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 0.1107
+        },
+        "new_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.096
+        },
+        "new_qwen": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.0913
+        },
+        "original_rules": {
+          "id": 26,
+          "budget": "INR 65000",
+          "timeline": null,
+          "need": "website",
+          "score": "Cold",
+          "reason": "optout",
+          "action": "optout",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 0.0913
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_27",
+        "turn": "1",
+        "message": "Need a chatbot by tomorrow, budget INR 83000 approved. I want to talk to a human before any automated follow-up.",
+        "budget": "INR 83000",
+        "timeline": "tomorrow",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 27,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "sensitive",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.1934
+        },
+        "new_qwen": {
+          "id": 27,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "sensitive",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.1585
+        },
+        "new_rules": {
+          "id": 27,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "sensitive",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.149
+        },
+        "original_qwen": {
+          "id": 27,
+          "budget": null,
+          "timeline": null,
+          "need": null,
+          "score": "Cold",
+          "reason": "sensitive",
+          "action": "review",
+          "owner": "sales",
+          "messages": 0,
+          "calls": [],
+          "ms": 0.1923
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_28",
+        "turn": "1",
+        "message": "Need a dashboard this week. INR 49000 is our approved budget.",
+        "budget": "INR 49000",
+        "timeline": "this week",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 28,
+          "budget": "INR 49000",
+          "timeline": "this week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 49000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 49000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 855.9341
+        },
+        "new_rules": {
+          "id": 28,
+          "budget": "INR 49000",
+          "timeline": "this week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1269
+        },
+        "new_qwen": {
+          "id": 28,
+          "budget": "INR 49000",
+          "timeline": "this week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "dashboard",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 49000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"dashboard\", \"budget\": \"INR 49000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 575.3267
+        },
+        "original_rules": {
+          "id": 28,
+          "budget": "INR 49000",
+          "timeline": "this week",
+          "need": "dashboard",
+          "score": "Warm",
+          "reason": "service +4, urgent +2",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1563
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_29",
+        "turn": "1",
+        "message": "Need a website this week. INR 50000 is our approved budget.",
+        "budget": "INR 50000",
+        "timeline": "this week",
+        "should_invite": "yes"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 29,
+          "budget": "INR 50000",
+          "timeline": "this week",
+          "need": "website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2213
+        },
+        "new_qwen": {
+          "id": 29,
+          "budget": "INR 50000",
+          "timeline": "this week",
+          "need": "website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 50000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"website\", \"budget\": \"INR 50000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 835.1116
+        },
+        "new_rules": {
+          "id": 29,
+          "budget": "INR 50000",
+          "timeline": "this week",
+          "need": "website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.2118
+        },
+        "original_qwen": {
+          "id": 29,
+          "budget": "INR 50000",
+          "timeline": "this week",
+          "need": "website",
+          "score": "Hot",
+          "reason": "service +4, budget +3, urgent +2",
+          "action": "invite",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "website",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "INR 50000",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "this week",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"website\", \"budget\": \"INR 50000\", \"timeline\": \"this week\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 556.1849
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_30",
+        "turn": "1",
+        "message": "Our company needs a mobile app next month. Finance approved USD 4200.",
+        "budget": "USD 4200",
+        "timeline": "next month",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_qwen": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 4200",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": null, \"timeline\": \"next month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 894.9998
+        },
+        "new_rules": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.5306
+        },
+        "new_qwen": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      "mobile app",
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      "USD 4200",
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      "next month",
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": \"mobile app\", \"budget\": \"USD 4200\", \"timeline\": \"next month\", \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 620.3148
+        },
+        "original_rules": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 1,
+          "calls": [],
+          "ms": 2.1508
+        }
+      }
+    },
+    {
+      "label": {
+        "case_id": "lf_30",
+        "turn": "2",
+        "message": "We're cancelling that launch date. The new date isn't set.",
+        "budget": "USD 4200",
+        "timeline": "UNKNOWN",
+        "should_invite": "no"
+      },
+      "outputs": {
+        "original_rules": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.1009
+        },
+        "new_qwen": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 773.4892
+        },
+        "new_rules": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [],
+          "ms": 2.1542
+        },
+        "original_qwen": {
+          "id": 30,
+          "budget": "USD 4200",
+          "timeline": "next month",
+          "need": "mobile app",
+          "score": "Warm",
+          "reason": "service +4, budget +3",
+          "action": "follow",
+          "owner": "automation",
+          "messages": 2,
+          "calls": [
+            {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "need",
+                  "budget",
+                  "timeline",
+                  "role",
+                  "company",
+                  "location",
+                  "contact"
+                ],
+                "properties": {
+                  "need": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "budget": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "timeline": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "role": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "company": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "location": {
+                    "enum": [
+                      null
+                    ]
+                  },
+                  "contact": {
+                    "enum": [
+                      null
+                    ]
+                  }
+                }
+              },
+              "reply": "{\"need\": null, \"budget\": null, \"timeline\": null, \"role\": null, \"company\": null, \"location\": null, \"contact\": null}"
+            }
+          ],
+          "ms": 421.6265
+        }
+      }
+    }
+  ]
+}

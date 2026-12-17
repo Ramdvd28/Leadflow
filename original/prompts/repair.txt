@@ -1,0 +1,1 @@
+The prior response failed validation. Return one JSON object containing all seven keys. Choose only permitted values, with null for unknowns.

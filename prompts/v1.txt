@@ -1,0 +1,1 @@
+Extract the buyer's project attributes from the enquiry. Use the provided choices. Use null for absent attributes. Return only JSON.
